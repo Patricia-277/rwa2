@@ -4,7 +4,7 @@ from pymysql.err import MySQLError
 from db import get_db_connection, close_db
 from werkzeug.security import generate_password_hash, check_password_hash
 
-#_________________________________________KonfiguracijA
+#_________________________________________KonfiguracijA!!!!!!!!!!!!
 app=Flask(__name__)
 app.config.from_pyfile( 'app.config' )
 app.teardown_appcontext( close_db )
